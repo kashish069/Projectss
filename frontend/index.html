@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parkinson's Voice Detection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>''
+    <div class="container">
+        <h1>Parkinson's Voice Detection</h1>
+        <p>Analyze your voice features to check for signs of Parkinson's disease.</p>
+
+        <form id="prediction-form">
+            <div class="input-group">
+                <label for="mdvp_fo">MDVP:Fo(Hz)</label>
+                <input type="text" id="mdvp_fo" name="mdvp_fo" required>
+            </div>
+            <div class="input-group">
+                <label for="mdvp_fhi">MDVP:Fhi(Hz)</label>
+                <input type="text" id="mdvp_fhi" name="mdvp_fhi" required>
+            </div>
+            <div class="input-group">
+                <label for="d2">D2</label>
+                <input type="text" id="d2" name="d2" required>
+            </div>
+            
+            <button type="submit">Analyze</button>
+        </form>
+
+        <div id="result" class="result">
+            <p id="result-text"></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
